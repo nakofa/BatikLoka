@@ -1,0 +1,14 @@
+
+Batik Tulis Parijoto | harga satuan Rp800,000
+  12 helai retail : Rp9,600,000
+  12 helai grosir : Rp8,640,000
+  [Notifikasi Pelanggan] status: DIBAYAR
+  [Notifikasi Pelanggan] status: DIPRODUKSI
+  [Notifikasi Pelanggan] status: SELESAI
+
+Batik Cap Menara | harga satuan Rp180,000
+  12 helai retail : Rp2,160,000
+  12 helai grosir : Rp1,944,000
+  [Notifikasi Pelanggan] status: DIBAYAR
+  [Notifikasi Pelanggan] status: DIPRODUKSI
+  [Notifikasi Pelanggan] status: SELESAI
